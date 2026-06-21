@@ -6,7 +6,7 @@ from datetime import datetime
 # KONFIGURASI HALAMAN UTAMA
 # ===================================================================
 st.set_page_config(
-    page_title="Prototipe AI Catering Tante Uchi",
+    page_title="Prototipe AI CATERING UCHI",
     page_icon="👩‍🍳",
     layout="wide"
 )
@@ -49,7 +49,7 @@ if 'chat_history' not in st.session_state:
 # SIDEBAR / NAVIGASI SISTEM
 # ===================================================================
 st.sidebar.image("https://cdn-icons-png.flaticon.com/512/3448/3448077.png", width=80)
-st.sidebar.title("Catering Tante Uchi v2")
+st.sidebar.title("CATERING UCHI")
 st.sidebar.write("System: Smart Availability-Aware Chatbot & Digital Ledger")
 st.sidebar.markdown("---")
 
@@ -59,15 +59,12 @@ pilihan_halaman = st.sidebar.radio(
 )
 
 st.sidebar.markdown("---")
-st.sidebar.info(
-    "💡 **Tips Demo:** Coba ubah stok menu menjadi 0 di halaman Dashboard, lalu beralih ke halaman Chatbot dan coba pesan menu tersebut. Lihat bagaimana AI mendeteksi status ketersediaannya secara real-time!"
-)
 
 # ===================================================================
 # INTERFACES 1: DASHBOARD UTAMA TANTE UCHI
 # ===================================================================
 if pilihan_halaman == "Dashboard Internal (Tante Uchi)":
-    st.title("👩‍🍳 Dashboard Pengelolaan Stok & Keuangan Digital")
+    st.title("Dashboard CATERING UCHI")
     st.write("Halaman internal khusus untuk Tante Uchi memantau bisnis tanpa pusing rekap manual.")
     st.markdown("---")
     
@@ -126,7 +123,7 @@ if pilihan_halaman == "Dashboard Internal (Tante Uchi)":
 # INTERFACES 2: SIMULASI CHATBOT WHATSAPP PELANGGAN
 # ===================================================================
 elif pilihan_halaman == "Simulasi WhatsApp Chatbot (Pelanggan)":
-    st.title("💬 WhatsApp AI Assistant - Catering Tante Uchi")
+    st.title("WhatsApp AI Assistant - CATERING UCHI")
     st.write("Simulasi interaksi 24/7 antara Pelanggan Katering dengan sistem AI Chatbot.")
     st.markdown("---")
     
