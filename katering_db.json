@@ -1,0 +1,62 @@
+{
+    "menu_stok": {
+        "Paket Catering Rumahan": {
+            "stok": 15,
+            "harga": 55000,
+            "status": "Available"
+        },
+        "Nasbox Nasi Kuning": {
+            "stok": 0,
+            "harga": 27500,
+            "status": "Habis"
+        },
+        "Nasbox Nasi Campur (Daging)": {
+            "stok": 10,
+            "harga": 27500,
+            "status": "Available"
+        },
+        "Nasbox Campur (Ayam)": {
+            "stok": 12,
+            "harga": 25000,
+            "status": "Available"
+        },
+        "Lontong Cap Gomek Box": {
+            "stok": 8,
+            "harga": 27500,
+            "status": "Available"
+        },
+        "Nasi Liwet Komplit Box": {
+            "stok": 10,
+            "harga": 37500,
+            "status": "Available"
+        },
+        "Nasbox Urap Komplit": {
+            "stok": 15,
+            "harga": 27500,
+            "status": "Available"
+        },
+        "Tumpeng Nasku": {
+            "stok": 5,
+            "harga": 37500,
+            "status": "Available"
+        }
+    },
+    "ledger_keuangan": [
+        {
+            "Tanggal": "2026-06-21 20:39",
+            "Pelanggan": "Pelanggan AI WhatsApp",
+            "Menu": "Nasbox Nasi Kuning",
+            "Jumlah": 10,
+            "Total Harga": 275000,
+            "Status Bayar": "Belum Bayar"
+        },
+        {
+            "Tanggal": "2026-06-21 20:44",
+            "Pelanggan": "kaixzy",
+            "Menu": "Nasbox Nasi Kuning",
+            "Jumlah": 10,
+            "Total Harga": 275000,
+            "Status Bayar": "Belum Bayar"
+        }
+    ]
+}
